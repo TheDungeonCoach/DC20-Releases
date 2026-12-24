@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1.1",
+  "version": "0.5.0",
   "race": "Food",
-  "release": "Burrito",
-  "built_at": "2026-09-01T06:45:54Z",
+  "release": "Cheesecake",
+  "built_at": "2026-12-24T09:09:27Z",
   "downloads": {
-    "android": "https://github.com/TheDungeonCoach/DC20-Releases/releases/download/v0.4.1.1/DC20-0.4.1.1-Burrito.apk",
-    "macos": "https://github.com/TheDungeonCoach/DC20-Releases/releases/download/v0.4.1.1/DC20-0.4.1.1-Burrito.dmg",
-    "windows": "https://github.com/TheDungeonCoach/DC20-Releases/releases/download/v0.4.1.1/DC20-0.4.1.1-Burrito.msi"
+    "android": "https://github.com/TheDungeonCoach/DC20-Releases/releases/download/v0.5.0/DC20-0.5.0-Cheesecake.apk",
+    "macos": "https://github.com/TheDungeonCoach/DC20-Releases/releases/download/v0.5.0/DC20-0.5.0-Cheesecake.dmg",
+    "windows": "https://github.com/TheDungeonCoach/DC20-Releases/releases/download/v0.5.0/DC20-0.5.0-Cheesecake.msi"
   }
 }
